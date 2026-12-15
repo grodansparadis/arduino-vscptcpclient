@@ -21,4 +21,9 @@ The library comes with a number of example sketches. See File > Examples > VscpT
 
 Copyright © 2000-2020 Åke Hedman, Grodans Paradis AB - MIT license.
 
+## Manual as PDF
 
+The whole manual is available as a PDF:
+[arduino-vscptcpclient.pdf](https://github.com/grodansparadis/arduino-vscptcpclient/releases/download/docs-latest/arduino-vscptcpclient.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).

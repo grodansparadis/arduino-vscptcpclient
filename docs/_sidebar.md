@@ -44,3 +44,5 @@
 
 * Other documentation
  * [VSCP documentation site](https://docs.vscp.org) ![External Link](./images/Icon_External_Link.png)
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/arduino-vscptcpclient/releases/download/docs-latest/arduino-vscptcpclient.pdf)

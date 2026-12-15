@@ -40,3 +40,6 @@ tests/bin
 
 # Codacy tooling
 .codacy/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/arduino-vscptcpclient.pdf
